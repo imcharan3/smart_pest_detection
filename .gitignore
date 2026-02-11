@@ -1,0 +1,5 @@
+venv/
+pestenv/
+tfenv/
+*.h5
+__pycache__/
